@@ -1,0 +1,37 @@
+<section id="contact" class="contact section" aria-labelledby="contact-title">
+  <div class="contact-copy reveal"><p class="kicker">04 / Contact</p><h2 id="contact-title">Have an idea?<br /><span>Let's make it real.</span></h2></div>
+  <form class="contact-form reveal" id="contact-form">
+    <label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+    <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+    <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+    <button type="submit">Send message</button><p id="form-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+<script>
+  const form = document.querySelector<HTMLFormElement>("#contact-form");
+  const status = document.querySelector<HTMLElement>("#form-status");
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const name = String(data.get("name") ?? "").trim();
+    if (status) status.textContent = `Thanks, ${name}. Your message is ready to send.`;
+    form.reset();
+  });
+</script>
+<style>
+  .section { width: min(100% - 3rem, 1200px); margin: 0 auto; padding: 7rem 0; }
+  .contact { display: grid; grid-template-columns: 1fr .75fr; gap: 5rem; align-items: start; }
+  .kicker { margin: 0 0 1.5rem; color: #ff4d00; font-size: .78rem; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; }
+  h2 { margin: 0; font-size: clamp(2.7rem,6vw,6rem); line-height: .98; letter-spacing: -.06em; }
+  h2 span { color: #ff4d00; }
+  .contact-form { display: flex; flex-direction: column; }
+  label { margin: 0 0 .5rem; color: #53504a; font-size: .78rem; font-weight: 800; }
+  input,textarea { width: 100%; margin-bottom: 1.25rem; border: 2px solid #151515; border-radius: 0; background: #fff; color: #151515; font: inherit; outline: none; }
+  input { height: 52px; padding: 0 1rem; }
+  textarea { resize: vertical; min-height: 130px; padding: 1rem; }
+  input:focus,textarea:focus { border-color: #ff4d00; box-shadow: 5px 5px 0 #151515; }
+  button { height: 52px; border: 2px solid #151515; border-radius: 0; background: #ff4d00; color: #fff; font: inherit; font-weight: 900; cursor: pointer; box-shadow: 5px 5px 0 #151515; }
+  button:hover { background: #151515; }
+  #form-status { min-height: 1.5rem; margin: .75rem 0 0; color: #ff4d00; font-size: .82rem; font-weight: 800; }
+  @media (max-width: 800px) { .section { width: min(100% - 2rem, 1200px); padding: 5rem 0; } .contact { grid-template-columns: 1fr; gap: 3rem; } }
+</style>

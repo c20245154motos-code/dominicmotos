@@ -1,0 +1,25 @@
+<section id="about" class="section" aria-labelledby="about-title">
+  <div class="section-heading reveal"><p class="kicker">01 / About</p><h2 id="about-title">Thoughtful design. Practical development.</h2></div>
+  <div class="about-grid reveal">
+    <p class="about-lead">I turn complex ideas into focused digital experiences that look considered and work beautifully.</p>
+    <div>
+      <p>My work combines strategy, visual design, and front-end development. The goal is always the same: make every interaction feel clear, purposeful, and easy to use.</p>
+      <div class="facts"><div><strong>End-to-end</strong><span>Idea to launch</span></div><div><strong>Responsive</strong><span>Every screen size</span></div><div><strong>Focused</strong><span>Built for real goals</span></div></div>
+    </div>
+  </div>
+</section>
+<style>
+  .section { width: min(100% - 3rem, 1200px); margin: 0 auto; padding: 7rem 0; }
+  .section-heading { display: grid; grid-template-columns: .55fr 1.45fr; align-items: end; }
+  .kicker { margin: 0 0 .9rem; color: #ff4d00; font-size: .78rem; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; }
+  h2 { max-width: 760px; margin: 0; font-size: clamp(2.3rem, 5vw, 4.8rem); line-height: 1; letter-spacing: -.055em; }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; margin-top: 4rem; }
+  .about-lead { margin: 0; color: #151515; font-size: clamp(1.5rem, 2.5vw, 2.25rem); line-height: 1.35; }
+  .about-grid > div p { margin: 0; color: #53504a; line-height: 1.8; }
+  .facts { display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem; margin-top: 2.5rem; }
+  .facts div { padding-top: 1rem; border-top: 3px solid #151515; }
+  .facts strong, .facts span { display: block; }
+  .facts strong { font-size: .9rem; }
+  .facts span { margin-top: .35rem; color: #777268; font-size: .78rem; }
+  @media (max-width: 700px) { .section { width: min(100% - 2rem, 1200px); padding: 5rem 0; } .section-heading,.about-grid { grid-template-columns: 1fr; } .section-heading { gap: 1rem; } .about-grid { gap: 2rem; margin-top: 2.5rem; } }
+</style>

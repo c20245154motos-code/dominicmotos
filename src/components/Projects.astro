@@ -1,0 +1,31 @@
+<section id="projects" class="section" aria-labelledby="projects-title">
+  <div class="heading reveal"><p class="kicker">03 / Projects</p><h2 id="projects-title">Selected work</h2></div>
+  <div class="project-grid reveal">
+    <article class="project project-large">
+      <div class="mockup"><div class="mockup-bar"><i></i><i></i><i></i></div><div class="mockup-content"><span>Portfolio system</span><strong>Ideas,<br />made visible.</strong></div></div>
+      <div class="project-meta"><h3>Personal Portfolio</h3><p>Branding / Design / Development</p></div>
+    </article>
+    <article class="project">
+      <div class="mockup mockup-orange"><div class="mockup-bar"><i></i><i></i><i></i></div><div class="mockup-content"><span>Operations dashboard</span><strong>Work,<br />simplified.</strong></div></div>
+      <div class="project-meta"><h3>Payroll System</h3><p>Product / Front-end / Data</p></div>
+    </article>
+  </div>
+</section>
+<style>
+  .section { width: min(100% - 3rem, 1200px); margin: 0 auto; padding: 7rem 0; }
+  .heading { display: grid; grid-template-columns: .55fr 1.45fr; align-items: end; }
+  .kicker { margin: 0 0 .9rem; color: #ff4d00; font-size: .78rem; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; }
+  h2 { margin: 0; font-size: clamp(2.3rem, 5vw, 4.8rem); line-height: 1; letter-spacing: -.055em; }
+  .project-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 1.25rem; margin-top: 4rem; }
+  .mockup { height: 420px; overflow: hidden; border: 3px solid #151515; border-radius: 0; background: #151515; color: #fff; box-shadow: 10px 10px 0 #ff4d00; }
+  .mockup-orange { background: #ffd84d; color: #151515; box-shadow: 10px 10px 0 #151515; }
+  .mockup-bar { height: 42px; display: flex; align-items: center; gap: 7px; padding: 0 16px; border-bottom: 3px solid currentColor; }
+  .mockup-bar i { width: 8px; height: 8px; border-radius: 0; background: #ff4d00; border: 1px solid currentColor; }
+  .mockup-content { height: calc(100% - 42px); display: flex; flex-direction: column; justify-content: space-between; padding: 2.5rem; }
+  .mockup-content span { color: currentColor; opacity: .65; font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; }
+  .mockup-content strong { font-size: clamp(2.5rem,5vw,5rem); line-height: .94; letter-spacing: -.06em; }
+  .project-meta { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; padding: 1rem 0; }
+  .project-meta h3 { margin: 0; font-size: 1.05rem; }
+  .project-meta p { margin: 0; color: #777268; font-size: .78rem; }
+  @media (max-width: 800px) { .section { width: min(100% - 2rem, 1200px); padding: 5rem 0; } .heading { grid-template-columns: 1fr; gap: 1rem; } .project-grid { grid-template-columns: 1fr; } }
+</style>

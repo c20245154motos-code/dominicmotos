@@ -1,0 +1,23 @@
+<section id="services" class="section" aria-labelledby="services-title">
+  <div class="heading reveal"><p class="kicker">02 / Services</p><h2 id="services-title">How can I help?</h2></div>
+  <div class="service-list reveal">
+    <article><span>01</span><h3>Websites</h3><p>Fast, accessible websites with a distinctive visual identity.</p></article>
+    <article><span>02</span><h3>Systems</h3><p>Practical web applications and tools tailored to daily workflows.</p></article>
+    <article><span>03</span><h3>Automation</h3><p>Focused integrations that remove repetitive work and connect tools.</p></article>
+    <article><span>04</span><h3>Digital Strategy</h3><p>Clear direction for product design, content, and implementation.</p></article>
+  </div>
+</section>
+<style>
+  .section { width: min(100% - 3rem, 1200px); margin: 0 auto; padding: 7rem 0; }
+  .heading { display: grid; grid-template-columns: .55fr 1.45fr; align-items: end; }
+  .kicker { margin: 0 0 .9rem; color: #ff4d00; font-size: .78rem; font-weight: 900; text-transform: uppercase; letter-spacing: .12em; }
+  h2 { margin: 0; font-size: clamp(2.3rem, 5vw, 4.8rem); line-height: 1; letter-spacing: -.055em; }
+  .service-list { display: grid; grid-template-columns: repeat(2,1fr); margin-top: 4rem; border-top: 3px solid #151515; }
+  article { min-height: 220px; padding: 2rem 2rem 2rem 0; border-bottom: 3px solid #151515; }
+  article:nth-child(odd) { border-right: 3px solid #151515; }
+  article:nth-child(even) { padding-left: 2rem; }
+  article span { color: #ff4d00; font-size: .75rem; font-weight: 900; }
+  h3 { margin: 3.5rem 0 .7rem; font-size: 1.5rem; }
+  article p { max-width: 430px; margin: 0; color: #53504a; line-height: 1.7; }
+  @media (max-width: 700px) { .section { width: min(100% - 2rem, 1200px); padding: 5rem 0; } .heading { grid-template-columns: 1fr; gap: 1rem; } .service-list { grid-template-columns: 1fr; } article,article:nth-child(even) { min-height: 180px; padding: 1.5rem 0; border-right: 0; } }
+</style>
